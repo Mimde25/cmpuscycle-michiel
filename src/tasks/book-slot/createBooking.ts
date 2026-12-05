@@ -89,7 +89,7 @@ function readRequestId(formData: FormData): string | undefined {
 // (a..b@x.be, x@y..com), a one-letter ending (a@b.c) and letters such as ä in the domain.
 const EMAIL =
   /^(?!.*\.\.)[\w!#$%&'*+/=?^`{|}~-](?:[\w!#$%&'*+/=?^`{|}~.-]*[\w!#$%&'*+/=?^`{|}~-])?@[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)*\.[a-z]{2,}$/i
-const EMAIL_MESSAGE = 'Enter your e-mail address in the right form, like name@example.com.'
+const EMAIL_MESSAGE = 'Enter your e-mail address in the right format, like name@example.com.'
 
 /** Checks the fields; returns a message for each field with a problem (none: all is well). */
 async function check(values: BookingValues, clinicSlug: string, { payload, now }: BookingContext) {
